@@ -2,10 +2,10 @@
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&height=300&color=4169E1&section=header&reversal=true&fontAlignY=68?type=waving&color=4169E1&height=120&section=footer"/>
 <p align="center">
   
-  <img
-    src="https://readme-typing-svg.herokuapp.com/?color=4169E1&size=35&center=true&vCenter=true&width=1000&lines=Hi!+I'm+João+Vitor+Santos+Souza+👋;Web+Developer+using+MVC+Architecture+🌐;Studying+at+SENAI+Suíço-Brasileiro+🏫;Welcome!+🤝"
-    alt="Typing SVG"
-  />
+ <img
+  src="https://readme-typing-svg.herokuapp.com/?color=4169E1&size=35&center=true&vCenter=true&width=1000&lines=Olá!+Eu+sou+João+Vitor+Santos+Souza+👋;Estudante+de+Engenharia+de+Software+🎓;Desenvolvedor+Full+Stack+em+Formação+💻;Seja+bem-vindo+ao+meu+perfil!+🤝"
+  alt="Typing SVG"
+/>
 </p>
 
 <div align="center">
