@@ -8,26 +8,19 @@
 />
 </p>
 
+# 📊 GitHub Stats:
+
 <div align="center">
+    <img height="180em" src="https://streak-stats.demolab.com/?user=Joao-vitorSantos08&theme=github_dark&hide_border=false" />
 
-  <a href="https://github.com/Joao-VitorSantos08">
-    <img 
-      width="400px"
-      src="https://github-readme-stats-eight-theta.vercel.app/api?username=Joao-VitorSantos08&show_icons=true&theme=radical&border_radius=10" 
-    />
-  </a>
-
-  &nbsp;&nbsp;&nbsp;&nbsp;
-
-  <a href="https://github.com/Joao-VitorSantos08">
-    <img 
-      width="400px"
-      src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Joao-VitorSantos08&layout=compact&theme=radical&border_radius=10" 
-    />
-  </a>
-
+  <br/>
+  <br/>
+  <img height="180em" src="https://github-readme-stats.shion.dev/api?username=Joao-vitorSantos08&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true" />
+  &nbsp;&nbsp;
+  <img height="180em" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Joao-vitorSantos08&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" />
 </div>
 
+---
 <br />
 
 
@@ -50,13 +43,10 @@
 ### 📚 Currently studying:
 
 <p align="left">
-  <img src="https://img.shields.io/badge/-Java-0D1117?style=for-the-badge&logo=openjdk&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/-TypeScript-0D1117?style=for-the-badge&logo=typescript&labelColor=0D1117" />
   <img src="https://img.shields.io/badge/-React-0D1117?style=for-the-badge&logo=react&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/-Spring%20Boot-0D1117?style=for-the-badge&logo=springboot&labelColor=0D1117" />
 </p>
-
-- Spring MVC  
-- React Hooks & API Consumption
-
   <br />
 
 ### ✅ Previously studied:
@@ -79,7 +69,6 @@
 ![GitHub](https://img.shields.io/badge/-GitHub-0D1117?style=for-the-badge&logo=github&labelColor=0D1117)
 ![MySQL Workbench](https://img.shields.io/badge/-MySQL%20Workbench-0D1117?style=for-the-badge&logo=mysql&labelColor=0D1117&textColor=0D1117)
 ![Power BI Desktop](https://img.shields.io/badge/-Power%20BI%20Desktop-0D1117?style=for-the-badge&logo=powerbi&labelColor=0D1117)
-
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=4169E1&height=120&section=footer"/>
 
